@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "x": 600,
+    "y": 600,
+    "w": 300,
+    "h": 180,
+    "img": "https://picsum.photos/seed/zswarm1/600/360"
+  },
+  {
+    "id": 2,
+    "x": -1200,
+    "y": 800,
+    "w": 240,
+    "h": 144,
+    "img": "https://picsum.photos/seed/zswarm2/480/288"
+  }
+]
